@@ -1,0 +1,35 @@
+{
+  "model_type": "lightgbm",
+  "sentence_transformer": "sentence-transformers/all-MiniLM-L6-v2",
+  "saved_sentence_transformer": true,
+  "stage1_thresholds": {
+    "tfidf": 0.0,
+    "jaccard": 0.0,
+    "wordnet_match": 0.0
+  },
+  "feature_columns": [
+    "emb_cosine",
+    "pos_hist_sim",
+    "negation_flag",
+    "char_similarity",
+    "stopword_ratio_diff",
+    "sentence_length_diff",
+    "sim_wordnet_max_avg",
+    "sim_wordnet_coverage",
+    "wup_similarity_max",
+    "wup_similarity_avg",
+    "top_k_noun_matches",
+    "top_k_verb_matches",
+    "antonym_flag",
+    "jaccard_lemma",
+    "word_count_ratio",
+    "tfidf_cosine",
+    "tfidf_topk_overlap",
+    "common_lemma_count",
+    "emb_diff_mean",
+    "emb_diff_max",
+    "emb_prod_mean",
+    "emb_prod_max"
+  ],
+  "notes": "Artifacts produced by hybrid_v2.py; reload vectorizer and model, then rebuild features identically before predict."
+}

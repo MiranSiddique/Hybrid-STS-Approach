@@ -1,0 +1,15 @@
+nltk 
+numpy 
+pandas 
+scikit-learn 
+torch 
+transformers 
+sentence-transformers
+sentencepiece
+datasets
+spacy
+scipy
+lightgbm # optional: will fallback if missing
+xgboost # optional: will fallback if missing
+python-Levenshtein # optional: for fuzzy ratios (fallback implemented if absent)
+
